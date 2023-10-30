@@ -1,184 +1,168 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
-
+---
 sidebar:
-    about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
-    # Profile information
-    name: Yen Hai Tran
-    tagline: Senior Test Engineering
-    avatar: profile.jpg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
-    # Sidebar links
-    email: tranyen93@gmail.com
-    phone: 085 8400 957
-    #website: blog.webjeda.com #do not add http://
-    linkedin: linkedin.com/in/YenHaiTran
-    github: github.com/HaiYenTran
-    #gitlab: https://github.com/HaiYenTran
-    #bitbucket:
-    #twitter: '@webjeda'
-    #stack-overflow: # Number/Username, e.g. 123456/alandoe
-    #codewars:
-    #goodreads: # Number-Username, e.g. 123456-alandoe
-    languages:
-      - idiom: English
-        level: Immediately     
-    interests:
-      - item: Reading
-        link:
-      - item: Travel
-        link:
-      - item: Cooking
-        link:
+  about: true
+  education: true
+  name: Yen Hai Tran
+  tagline: Senior Test Engineering
+  avatar: profile.jpg
+  email: tranyen93@gmail.com
+  phone: 085 8400 957
+  linkedin: linkedin.com/in/YenHaiTran
+  github: github.com/HaiYenTran
+  languages:
+    - idiom: English
+      level: Immediately
+  interests:
+    - item: Reading
+      link: null
+    - item: Travel
+      link: null
+    - item: Cooking
+      link: null
 career-profile:
-    title: Career Profile
-    summary: Trustworthy, Responsible, and Sociable
-   
+  title: Career Profile
+  summary: Trustworthy, Responsible, and Sociable
 education:
-    - degree: Bachelor's degree Communication and computer network
-      university: University of Can Tho
-      time: 2014 - 2018    
-    - degree: Fsoft – Global Software talent                                                   
-      university: Fsoft
-      time: 6-2016
-    - degree: KMS – Katalon course                                                
-      time: 8-2018
-    - degree: Test Automation - Selenium                                                
-      time: 12-2019
-    - degree: ISTQB course                                                
-      time: 6-2020
-    - degree: Test Automation - Custom framework                                                
-      time: 11-2020
+  - degree: Bachelor's degree Communication and computer network
+    university: University of Can Tho
+    time: 2014 - 2018
+  - degree: Fsoft – Global Software talent
+    university: Fsoft
+    time: 6-2016
+  - degree: KMS – Katalon course
+    time: 8-2018
+  - degree: Test Automation - Selenium
+    time: 12-2019
+  - degree: ISTQB course
+    time: 6-2020
+  - degree: Test Automation - Custom framework
+    time: 11-2020
 experiences:
- - role: Sr. Automation Tester
-     time: October, 2021 to Present
-     company: KMS Technology - Greenphire Project 
-     details: | 
-        The tester work as the key member of automation team who can work independently in the project. 
-      - Maintenance: 3 products weekly
-      - Implement new test scripts
+  - role: Sr. Automation Tester
+    time: October, 2021 to Present
+    company: KMS Technology - Greenphire Project
+    details: >
+      The tester work as the key member of automation team who can work
+      independently in the project
+
+      - Maintenance 3 products weekly
+
       - Create and update the knowledge pages/ documentation
+
       - Collaborate with the developer and manual SQAs to solve testing issues.
-     
-   - role: Manual Tester
-     time: October, 2017 to October, 2021
-     company: KMS Technology - ERT Project 
-     details: |       
-      The Tester works on the validation of study software, reports, translations and change control, as well as reviews and approves the CSV package according to the SOPs and Work Instructions.
+  - role: Manual Tester
+    time: October, 2017 to October, 2021
+    company: KMS Technology - ERT Project
+    details: >
+      The Tester works on the validation of study software, reports,
+      translations and change control, as well as reviews and approves the CSV
+      package according to the SOPs and Work Instructions.
+
       The Tester is also responsible for the overall test effort, quality, and timelines for assigned projects, taking ownership of the project and clearing any roadblocks that arise in day to day.
+
       - Execute test scripts
+
       - Report defect and testing process, investigate issues
+
       - Responsible for testing deliverables released in agreed timelines and quality
+
       - Create the test cases, test summary and traceability documents for studies
+
       - Assigns and coordinates testing task and monitors their efficiency and quality
+
       - Creates and runs reports on the project
+
       - Provides accurate testing estimates to squad team
+
       - Provides timely feedback when specifications are incomplete or inaccurate
+
       - 3 points for estimation of timelines, project estimate tool
+
       - Works as Offshore-QCC role to coordinate project, estimate and deal the timeline, budget hours, plan and assign tasks to team members.
-   
-   - role: Interns
-     time: May, 2017 to October, 2017
-     company: DEK Technology VN, Ho Chi Minh, Vietnam 
-     details: |
- 
-         - Execute test script, developed test cases and test scenarios for functional test
-         - Prepare test environment on Jenkins.
-         - Run test with Jenkins.
-         - Support team member.
-         - Apply Scrum testing process.
-         
+  - role: Interns
+    time: May, 2017 to October, 2017
+    company: DEK Technology VN, Ho Chi Minh, Vietnam
+    details: >
+      
+      - Execute test script, developed test cases and test scenarios for functional test
+
+      - Prepare test environment on Jenkins.
+
+      - Run test with Jenkins.
+
+      - Support team member.
+
+      - Apply Scrum testing process.
 projects:
-    title: Personal Projects
-    intro: >
-     
-    assignments:
-      - title:  Katalon - Internal project
-        link: "#hook"
-        tagline: "Understand web-based application automated testing. Able to write custom keywords using Groovy language "
-
-      - title:  Selenium - Basic 
-        link: "#"
-        tagline: "Know basic Selnium tool -Novice level"
-
-      - title:  Selenium - Custom Framework
-        link: "#"
-        tagline: "Have the overview of a test automation framework."
-
-     
+  title: Personal Projects
+  intro: ""
+  assignments:
+    - title: Katalon - Internal project
+      link: "#hook"
+      tagline: "Understand web-based application automated testing. Able to write
+        custom keywords using Groovy language "
+    - title: Selenium - Basic
+      link: "#"
+      tagline: Know basic Selnium tool -Novice level
+    - title: Selenium - Custom Framework
+      link: "#"
+      tagline: Have the overview of a test automation framework.
 publications:
-    title:  ADDITIONAL INFORMATION 
-    intro: |
-      
-    papers:
-      - title:  Over 5 year of experience in software testing, has 2 years of experience in automation testing
-        link:
-        authors:
-        conference:
-
-      - title:  Commitment to excellence and self-improvement
-        link:
-        authors:
-        conference:
-
-      - title:  Good IT background, critical and logical thinking skills
-        link:
-        authors:
-        conference:
-        
-      - title:  Communicate progress, test results and quality risks both internally and directly to the client
-        link:
-        authors:
-        conference:
-        
-      - title:  Build bridge among parties and reach to goal 
-        link:
-        authors:
-        conference:
-        
-      - title:  Going to full-stacks tester 
-        link:
-        authors:
-        conference:
-      
-      - title:  Proactive for reaching goal of projects 
-        link:
-        authors:
-        conference:
-
-    
+  title: ADDITIONAL INFORMATION
+  intro: ""
+  papers:
+    - title: Over 5 year of experience in software testing, has 2 years of experience
+        in automation testing
+      link: null
+      authors: null
+      conference: null
+    - title: Commitment to excellence and self-improvement
+      link: null
+      authors: null
+      conference: null
+    - title: Good IT background, critical and logical thinking skills
+      link: null
+      authors: null
+      conference: null
+    - title: Communicate progress, test results and quality risks both internally and
+        directly to the client
+      link: null
+      authors: null
+      conference: null
+    - title: Build bridge among parties and reach to goal
+      link: null
+      authors: null
+      conference: null
+    - title: Going to full-stacks tester
+      link: null
+      authors: null
+      conference: null
+    - title: Proactive for reaching goal of projects
+      link: null
+      authors: null
+      conference: null
 skills:
-    title: Skills &amp; Proficiency
-    
-    toolset:
-        
-      - name: Selenium
-        level: 70%
-        
-      - name: Java
-        level: 60%
-                
-      - name: Groovy
-        level: 30%
-        
-      - name: Cucumber BDD framework
-        level: 40%
-        
-      - name: Katalon
-        level: 70%
-        
-      - name: Jira
-        level: 90%
-        
-      - name: GitLab/GitHub
-        level: 60%
-
-      - name: Jenkins
-        level:  70%
-
-      - name: Postman
-        level:  30%
-        
+  title: Skills &amp; Proficiency
+  toolset:
+    - name: Selenium
+      level: 70%
+    - name: Java
+      level: 60%
+    - name: Groovy
+      level: 30%
+    - name: Cucumber BDD framework
+      level: 40%
+    - name: Katalon
+      level: 70%
+    - name: Jira
+      level: 90%
+    - name: GitLab/GitHub
+      level: 60%
+    - name: Jenkins
+      level: 70%
+    - name: Postman
+      level: 30%
 footer: >
- Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Yen Hai Tran</a>
+  Designed with <i class="fas fa-heart"></i> by <a
+  href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Yen Hai
+  Tran</a>
