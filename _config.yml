@@ -3,7 +3,7 @@
 # Site Settings
 title: My Resume
 url: 'http://webjeda.com'
-baseurl: '/YenHaiTran_CV' #change it according to your repository name
+baseurl: '/YenTran_CV' #change it according to your repository name
 description: My online CV - Yen Hai Tran
 # Style will be applied only after restarting the build or serve. Just choose one of the options.
 theme_skin: blue # blue turquoise green berry orange ceramic
