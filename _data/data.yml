@@ -7,7 +7,7 @@ sidebar:
     education: True # set to False if you want education in main section instead of in sidebar
     # Profile information
     name: Yen Hai Tran
-    tagline: Middle Test Engineering
+    tagline: Senior Test Engineering
     avatar: profile.jpg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
     # Sidebar links
     email: tranyen93@gmail.com
@@ -53,12 +53,20 @@ education:
     - degree: Test Automation - Custom framework                                                
       time: 11-2020
 experiences:
-   - role: Tester
-     time: October, 2017 to Present
-     company: KMS Technology - Healthcare Project 
+ - role: Sr. Automation Tester
+     time: October, 2021 to Present
+     company: KMS Technology - Greenphire Project 
      details: | 
-      One of biggest biopharmaceutical and healthcare organizations in the world with nearly 50 years of experience in clinical services and customizable medical devices
-      
+        The tester work as the key member of automation team who can work independently in the project. 
+      - Maintenance: 3 products weekly
+      - Implement new test scripts
+      - Create and update the knowledge pages/ documentation
+      - Collaborate with the developer and manual SQAs to solve testing issues.
+     
+   - role: Manual Tester
+     time: October, 2017 to October, 2021
+     company: KMS Technology - ERT Project 
+     details: |       
       The Tester works on the validation of study software, reports, translations and change control, as well as reviews and approves the CSV package according to the SOPs and Work Instructions.
       The Tester is also responsible for the overall test effort, quality, and timelines for assigned projects, taking ownership of the project and clearing any roadblocks that arise in day to day.
       - Execute test scripts
@@ -106,7 +114,7 @@ publications:
     intro: |
       
     papers:
-      - title:  Over 3 year of experience in software testing, has experience in automation testing
+      - title:  Over 5 year of experience in software testing, has 2 years of experience in automation testing
         link:
         authors:
         conference:
@@ -148,25 +156,31 @@ skills:
     toolset:
         
       - name: Selenium
-        level: 30%
+        level: 70%
         
       - name: Java
         level: 60%
                 
       - name: Groovy
-        level: 10%
+        level: 30%
         
       - name: Cucumber BDD framework
-        level: 20%
+        level: 40%
         
       - name: Katalon
-        level: 60%
+        level: 70%
         
       - name: Jira
         level: 90%
         
       - name: GitLab/GitHub
         level: 60%
+
+      - name: Jenkins
+        level:  70%
+
+      - name: Postman
+        level:  30%
         
 footer: >
  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Yen Hai Tran</a>
