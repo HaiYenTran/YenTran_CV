@@ -36,7 +36,7 @@ training:
 experiences:
   - role: Sr. Automation Tester
     time: Oct 2021 – Present
-    company: "KMS Technology, web and API products for a client"
+    company: "KMS Technology, Suvoda Project (Greenphire until 2025)"
     details: |
       - Own test automation for a large product, one of the client's three
       - Doubled output from 8 to 16 test cases per week by applying AI to the workflow
@@ -52,7 +52,7 @@ experiences:
       - Solve testing issues with developers and SQAs, and maintain documentation
   - role: Manual Tester
     time: Oct 2017 – Oct 2021
-    company: "KMS Technology, study software"
+    company: "KMS Technology, ERT Project"
     details: |
       Worked on the validation of study software, reports, translations and change control; reviewed and approved the CSV package according to the SOPs and Work Instructions.
 
