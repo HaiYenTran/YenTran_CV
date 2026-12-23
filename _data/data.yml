@@ -40,11 +40,10 @@ experiences:
     details: |
       - Own test automation for a large product, one of the client's three
       - Doubled output from 8 to 16 test cases per week by applying AI to the workflow
+      - Cut test execution time by 30% across all three products by refactoring test code
       - Kept the flaky-test rate at 5% or lower, with no critical bugs
       - Created a Claude Code skill that turns manual test cases into automation scripts
-      - Quickly learned a new Selenide framework and moved the project to it from Katalon
-      - Maintained the existing Katalon framework for two products
-      - Refactored test code to shorten execution time across all three products
+      - Maintained three products on Katalon, then quickly learned the client's new Selenide framework and moved all three to it
       - Supported CI server migrations (Jenkins, GitHub Actions) and kept test runs going
       - Expanded test coverage in a team of 7, later maintained the project alone
       - Delivered automation training sessions to 6 SQA team members, guided new joiners
@@ -80,7 +79,7 @@ projects:
       tagline: "Web-based automated testing, with custom keywords written in Groovy."
 skills:
   - group: Automation
-    items: Selenium, Selenide, Playwright, Katalon, Cucumber BDD framework
+    items: Selenium, Selenide, Katalon, Cucumber BDD framework, Playwright (trial use)
   - group: API testing
     items: Postman
   - group: AI
