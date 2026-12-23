@@ -77,7 +77,7 @@ skills:
     items: Postman
   - group: AI
     items: Claude Code, custom skills, AI agents
-  - group: Languages
+  - group: Programming
     items: Java, Groovy
   - group: Tools
     items: Jenkins, GitHub Actions, GitLab/GitHub, IntelliJ IDEA, Jira
