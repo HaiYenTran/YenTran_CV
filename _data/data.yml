@@ -75,6 +75,11 @@ experiences:
 projects:
   title: Personal projects
   assignments:
+    - title: YEN OS, personal AI system
+      tagline: "Built with AI agents to automate everyday work. AI assistants share one Notion knowledge base and set of rules, and custom Claude skills turn raw video into finished reels, draft content and summarise books."
+    - title: yenhaitran.com
+      link: https://yenhaitran.com/
+      tagline: "Personal website with articles, an interactive quiz and a progress-tracking tool. Moved from hand-written code to building with AI."
     - title: Katalon – Internal project
       tagline: "Web-based automated testing, with custom keywords written in Groovy."
 skills:
@@ -83,7 +88,7 @@ skills:
   - group: API testing
     items: Postman
   - group: AI
-    items: Claude Code, skills
+    items: Claude Code, custom skills, AI agents
   - group: Languages
     items: Java, Groovy
   - group: Tools

@@ -73,7 +73,7 @@
 
     <section>
       <h2>{{ cv.projects.title }}</h2>
-      {% for project in cv.projects.assignments %}<p><strong>{{ project.title }}:</strong> {{ project.tagline }}</p>
+      {% for project in cv.projects.assignments %}<p><strong>{% if project.link %}<a href="{{ project.link }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}:</strong> {{ project.tagline }}</p>
       {% endfor %}
     </section>
   </main>
