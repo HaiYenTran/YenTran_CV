@@ -15,7 +15,7 @@ sidebar:
     - item: Travel
     - item: Cooking
 career-profile:
-  summary: "Senior automation tester with over 9 years in software testing, including over 5 years in automation. Owns test automation for one of a client's three web and API products, works directly with the client, and keeps adopting new tools such as AI."
+  summary: "Senior automation tester with over 9 years in software testing, including over 5 years in automation. Owns automation for one of a client's three web and API products, works independently and directly with the client, and keeps adopting new tools like AI."
 education:
   - degree: "Bachelor's degree, Communication and Computer Network"
     university: University of Can Tho
@@ -25,14 +25,10 @@ training:
     time: "2026"
   - name: Test Automation – Custom framework
     time: Nov 2020
-  - name: ISTQB course
-    time: Jun 2020
   - name: Test Automation – Selenium
     time: Dec 2019
   - name: KMS – Katalon course
     time: Aug 2018
-  - name: Fsoft – Global Software Talent
-    time: Jun 2016
 experiences:
   - role: Sr. Automation Tester
     time: Oct 2021 – Present
@@ -43,27 +39,18 @@ experiences:
       - Cut test execution time by 30% across all three products by refactoring test code
       - Kept the flaky-test rate at 5% or lower, with no critical bugs
       - Created a Claude Code skill that turns manual test cases into automation scripts
-      - Adapted quickly to the new framework after maintaining 3 products on Katalon
       - Supported CI server migrations (Jenkins, GitHub Actions) and kept test runs going
       - Expanded test coverage in a team of 7, later maintained the project alone
       - Delivered automation training sessions to 6 SQA team members, guided new joiners
       - Received positive feedback from the SQA team for automation and regression testing support that contributed to successful product releases
-      - Solve testing issues with developers and SQAs, and maintain documentation
   - role: Manual Tester
     time: Oct 2017 – Oct 2021
     company: "KMS Technology, ERT Project"
     details: |
-      Worked on the validation of study software, reports, translations and change control; reviewed and approved the CSV package according to the SOPs and Work Instructions.
-
-      Responsible for the overall test effort, quality and timelines of assigned projects, taking ownership and clearing roadblocks that arose day to day.
-
-      - Executed test scripts, reported defects and investigated issues
-      - Delivered testing deliverables within agreed timelines and quality
-      - Created test cases, test summaries, traceability documents and project reports
-      - Assigned and coordinated testing tasks, monitoring their efficiency and quality
-      - Gave the squad team accurate testing estimates, using 3-point estimation
-      - Provided timely feedback when specifications were incomplete or inaccurate
-      - Offshore QCC role: coordinated the project, estimated and agreed timeline and budget hours, planned and assigned tasks to team members
+      - Validated study software, reports, translations and change control; reviewed and approved the CSV package according to SOPs and Work Instructions
+      - Owned test effort, quality and timelines for projects, delivering on schedule
+      - Created and executed test cases, reported defects and kept traceability documents
+      - Estimated testing effort with 3-point estimation; as Offshore QCC, coordinated the project, agreed timeline and budget hours, and assigned tasks to team members
       - Learned test automation during this role, then moved into automation
   - role: Intern
     time: May 2017 – Oct 2017
@@ -76,7 +63,7 @@ projects:
   title: Personal projects
   assignments:
     - title: YEN OS, personal AI system
-      tagline: "Adopted new AI tools and combined them into one workflow that takes an idea to published content: draft the script with ChatGPT, turn it into voice and avatar video with ElevenLabs and HeyGen, edit and subtitle it with Claude agents and custom skills, then publish on YouTube and Facebook. A shared Notion knowledge base carries the context, making repeated work reusable."
+      tagline: "Combined new AI tools into one workflow, from ChatGPT scripts to ElevenLabs and HeyGen video, edited with Claude agents and custom skills for YouTube and Facebook, sharing one Notion knowledge base."
     - title: yenhaitran.com
       link: https://yenhaitran.com/
       tagline: "Moved from hand-written code to AI-assisted development, building a website with a quiz and a progress-tracking tool using ChatGPT and Claude."
