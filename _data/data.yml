@@ -15,7 +15,7 @@ sidebar:
     - item: Travel
     - item: Cooking
 career-profile:
-  summary: "Automation tester with over 9 years in software testing, including over 5 years in automation. Owns test automation for one of a client's three web and API products, works independently and directly with the client, and uses AI to deliver faster."
+  summary: "Senior automation tester with over 9 years in software testing, including over 5 years in automation. Owns test automation for one of a client's three web and API products, works directly with the client, and keeps adopting new tools such as AI."
 education:
   - degree: "Bachelor's degree, Communication and Computer Network"
     university: University of Can Tho
@@ -76,10 +76,10 @@ projects:
   title: Personal projects
   assignments:
     - title: YEN OS, personal AI system
-      tagline: "Combined AI tools into one workflow that takes an idea to published content: draft the script with ChatGPT, turn it into voice and avatar video with ElevenLabs and HeyGen, edit and subtitle it with Claude agents and custom skills, then publish on YouTube and Facebook. A shared Notion knowledge base carries the context through every step, so repeated work becomes a reusable process."
+      tagline: "Adopted new AI tools and combined them into one workflow that takes an idea to published content: draft the script with ChatGPT, turn it into voice and avatar video with ElevenLabs and HeyGen, edit and subtitle it with Claude agents and custom skills, then publish on YouTube and Facebook. A shared Notion knowledge base carries the context, making repeated work reusable."
     - title: yenhaitran.com
       link: https://yenhaitran.com/
-      tagline: "Personal website with articles, an interactive quiz and a progress-tracking tool. Moved from hand-written code to building with AI."
+      tagline: "Moved from hand-written code to AI-assisted development, building a website with a quiz and a progress-tracking tool using ChatGPT and Claude."
     - title: Katalon – Internal project
       tagline: "Web test automation with custom Groovy keywords."
 skills:
