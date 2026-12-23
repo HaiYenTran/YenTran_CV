@@ -78,17 +78,6 @@ projects:
   assignments:
     - title: Katalon – Internal project
       tagline: "Web-based automated testing, with custom keywords written in Groovy."
-    - title: Selenium – Custom framework
-      tagline: "Studied automation framework structure."
-additional:
-  title: Additional information
-  items:
-    - Trustworthy, responsible, sociable and proactive in reaching project goals
-    - Commitment to excellence and self-improvement
-    - Good IT background, critical and logical thinking skills
-    - Communicate progress, results and quality risks internally and to the client
-    - Build bridges among parties to reach the goal
-    - Working towards becoming a full-stack tester
 skills:
   - group: Automation
     items: Selenium, Selenide, Playwright, Katalon, Cucumber BDD framework

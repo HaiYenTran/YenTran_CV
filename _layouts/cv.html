@@ -76,14 +76,6 @@
       {% for project in cv.projects.assignments %}<p><strong>{{ project.title }}:</strong> {{ project.tagline }}</p>
       {% endfor %}
     </section>
-
-    <section>
-      <h2>{{ cv.additional.title }}</h2>
-      <ul>
-        {% for item in cv.additional.items %}<li>{{ item }}</li>
-        {% endfor %}
-      </ul>
-    </section>
   </main>
 </div>
 {% if site.analytics %}{% include analytics.html %}{% endif %}
