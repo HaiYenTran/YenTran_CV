@@ -43,7 +43,7 @@ experiences:
       - Cut test execution time by 30% across all three products by refactoring test code
       - Kept the flaky-test rate at 5% or lower, with no critical bugs
       - Created a Claude Code skill that turns manual test cases into automation scripts
-      - Quickly adapted to the new framework after maintaining all three products on Katalon
+      - Adapted quickly to the new framework after maintaining 3 products on Katalon
       - Supported CI server migrations (Jenkins, GitHub Actions) and kept test runs going
       - Expanded test coverage in a team of 7, later maintained the project alone
       - Delivered automation training sessions to 6 SQA team members, guided new joiners
@@ -76,12 +76,12 @@ projects:
   title: Personal projects
   assignments:
     - title: YEN OS, personal AI system
-      tagline: "Built with AI agents to automate everyday work. AI assistants share one Notion knowledge base and set of rules, and custom Claude skills turn raw video into finished reels, draft content and summarise books."
+      tagline: "Built with AI agents to automate content work from script to finished video. Notion holds the shared knowledge base, ChatGPT plans and writes scripts, Claude agents and custom skills edit video, draft posts and summarise books, ElevenLabs creates the voice-over, HeyGen creates avatar videos, and YouTube and Facebook are the publishing channels."
     - title: yenhaitran.com
       link: https://yenhaitran.com/
       tagline: "Personal website with articles, an interactive quiz and a progress-tracking tool. Moved from hand-written code to building with AI."
     - title: Katalon – Internal project
-      tagline: "Web-based automated testing, with custom keywords written in Groovy."
+      tagline: "Web test automation with custom Groovy keywords."
 skills:
   - group: Automation
     items: Selenium, Selenide, Katalon, Cucumber BDD framework, Playwright (working knowledge)
