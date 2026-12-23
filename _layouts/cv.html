@@ -1,0 +1,91 @@
+{% assign cv = site.data.data %}
+{% assign me = cv.sidebar %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ me.name }} – {{ me.tagline }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="shortcut icon" href="{{ site.baseurl }}/favicon.ico">
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/cv.css">
+</head>
+<body>
+<div class="page">
+  <header class="intro">
+    <h1>{{ me.name }}</h1>
+    <p class="tagline">{{ me.tagline }}</p>
+    <p>{{ cv.career-profile.summary }}</p>
+  </header>
+
+  <aside>
+    {% if me.avatar %}<img class="avatar" src="{{ site.baseurl }}/assets/images/{{ me.avatar }}" alt="{{ me.name }}">{% endif %}
+
+    <section>
+      <h2>Contact</h2>
+      {% if me.email %}<p><a href="mailto:{{ me.email }}">{{ me.email }}</a></p>{% endif %}
+      {% if me.phone %}<p><a href="tel:{{ me.phone | remove: ' ' }}">{{ me.phone }}</a></p>{% endif %}
+      {% if me.linkedin %}<p><a href="https://{{ me.linkedin }}">{{ me.linkedin }}</a></p>{% endif %}
+      {% if me.github %}<p><a href="https://{{ me.github }}">{{ me.github }}</a></p>{% endif %}
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      {% for skill in cv.skills %}<p><strong>{{ skill.group }}</strong>{{ skill.items }}</p>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      {% for item in cv.education %}<p><strong>{{ item.degree }}</strong>{{ item.university }}<small>{{ item.time }}</small></p>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h2>Training</h2>
+      {% for item in cv.training %}<p>{{ item.name }}<small>{{ item.time }}</small></p>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      {% for language in me.languages %}<p>{{ language.idiom }}: {{ language.level }}</p>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h2>Interests</h2>
+      <p>{% for interest in me.interests %}{{ interest.item }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    </section>
+  </aside>
+
+  <main>
+    <section>
+      <h2>Experience</h2>
+      {% for job in cv.experiences %}
+      <article>
+        <h3>{{ job.role }} <span>{{ job.time }}</span></h3>
+        <p class="company">{{ job.company }}</p>
+        {{ job.details | markdownify }}
+      </article>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h2>{{ cv.projects.title }}</h2>
+      {% for project in cv.projects.assignments %}<p><strong>{{ project.title }}:</strong> {{ project.tagline }}</p>
+      {% endfor %}
+    </section>
+
+    <section>
+      <h2>{{ cv.additional.title }}</h2>
+      <ul>
+        {% for item in cv.additional.items %}<li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  </main>
+</div>
+{% if site.analytics %}{% include analytics.html %}{% endif %}
+</body>
+</html>
